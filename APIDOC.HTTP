@@ -189,6 +189,7 @@ Authorization: Token f93b750256d19b06232e211ad77ed98df947e7db
 {
     "id":17
 }
+
 #=========STUDENT============#
 #api call for register
 ###
@@ -223,7 +224,7 @@ POST  http://127.0.0.1:8000/api/student/jwt/refresh/login
 Content-Type: application/json
 
 {
-    "refresh":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoicmVmcmVzaCIsImV4cCI6MTc5NTE0OTcxMywiaWF0IjoxNzk1MDYzMzEzLCJqdGkiOiJmZDEzZGY2MjFhZDc0YTQzYjdkMDA5OTQ1MjEzYmMxOSIsInVzZXJfaWQiOiI3In0.E-0yqZFDPyCpltoVYGdOHY9Us8ALbMwyGWoCmBZf2-c"
+    "refresh":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoicmVmcmVzaCIsImV4cCI6MTc5NjE4MDQ0NiwiaWF0IjoxNzk2MDk0MDQ2LCJqdGkiOiIxOWY3ZTdjNDkyNTU0M2Y4OTlhYmZjMDFlZTJjODgyNiIsInVzZXJfaWQiOiI3In0.nLOiAXOl7dzsWFuSHOXwy8Ipw2c9cxVR5TMuiFDW_TM"
 }
 
 #
@@ -244,4 +245,44 @@ Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoic
     "qualification": "Btech Computer Science",
     "linkedin_url": "https://www.linkedin.com/in/ayush",
     "github_url": "https://github.com/ayush"
+}
+
+#
+###
+
+POST http://127.0.0.1:8000/enrollment/course/11/enroll/
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzk2MTAxMzIxLCJpYXQiOjE3OTYxMDEwMjEsImp0aSI6ImI3NmUxMmY3MDgyOTQwNDY4MGY5YTMwYTA2Yzk0Y2FmIiwidXNlcl9pZCI6IjcifQ.o1rFdRKUUV8eKIDIA8SwXfVk3ScqXdc3xQmfYW13aKk
+
+{
+   "enrollment_date":"2024-06-20"
+}
+
+#
+###
+
+GET http://127.0.0.1:8000/enrollment/enroll/1/
+Accept: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzk2MTAwMzIwLCJpYXQiOjE3OTYxMDAwMjAsImp0aSI6ImIwZTJmNTFhNGM2OTRiYTViMTYwZTk0ODNiYjdiNTk4IiwidXNlcl9pZCI6IjcifQ.MuuA0C7rJ8xY7O48Cg4vYuL-uC_DUWbS7sl4eeW8i5o
+
+#
+###
+
+PUT http://127.0.0.1:8000/enrollment/enroll/3/
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzk2MTAwNDU4LCJpYXQiOjE3OTYxMDAxNTgsImp0aSI6IjY3YWExZTRmYTg2MjQxMjViZGI5ZmE1NDY1YWRhZGUwIiwidXNlcl9pZCI6IjcifQ.cTyuPPQixRz_7ZlXsjq2M91DRDcebpp5E69lZn-HaVk
+
+{
+    "enrollment_date":"2026-08-21"
+}
+
+#
+###
+
+DELETE http://127.0.0.1:8000/enrollment/enroll/3/
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzk2MTAwNDU4LCJpYXQiOjE3OTYxMDAxNTgsImp0aSI6IjY3YWExZTRmYTg2MjQxMjViZGI5ZmE1NDY1YWRhZGUwIiwidXNlcl9pZCI6IjcifQ.cTyuPPQixRz_7ZlXsjq2M91DRDcebpp5E69lZn-HaVk
+
+{
+    "id":3
 }
