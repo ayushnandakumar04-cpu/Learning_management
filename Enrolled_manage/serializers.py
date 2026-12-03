@@ -7,7 +7,7 @@ from course_manage.serializers import CourseSerializer
 
 class EnrollmentSerializer(serializers.ModelSerializer):
 
-    course = serializers.SerializerMethodField(read_only=True)
+    course = CourseSerializer(read_only=True)
 
     class Meta:
 
@@ -17,10 +17,10 @@ class EnrollmentSerializer(serializers.ModelSerializer):
 
         read_only_fields = ["id","course","created_by","created_at","updated_at"]
 
-    def get_course(self,obj):
+    # def get_course(self,obj):
 
-         course_object = Course.objects.filter(course=obj)
+    #      course_object = Course.objects.filter(course=obj)
 
-         serializer_instance = CourseSerializer(course_object,many=True)
+    #      serializer_instance = CourseSerializer(course_object,many=True)
 
-         return serializer_instance.data
+    #      return serializer_instance.data
