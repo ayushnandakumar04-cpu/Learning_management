@@ -224,7 +224,7 @@ POST  http://127.0.0.1:8000/api/student/jwt/refresh/login
 Content-Type: application/json
 
 {
-    "refresh":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoicmVmcmVzaCIsImV4cCI6MTc5NjM1MzU4OCwiaWF0IjoxNzk2MjY3MTg4LCJqdGkiOiIyMWQ2NTQ3YjMwOWM0ODFlYTIzMzQ0Y2M4OGFlMGU4MiIsInVzZXJfaWQiOiI3In0.iMFF2S4OZSzcvdjSYiuf_smmkp-K9VEHiLpRDgW439g"
+    "refresh":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoicmVmcmVzaCIsImV4cCI6MTc5NjUzMzAyNiwiaWF0IjoxNzk2NDQ2NjI2LCJqdGkiOiIzYTQ5ZTRlODg3NDI0MGNhYWYyNThiNTU0NTFlMmVkMiIsInVzZXJfaWQiOiI3In0.NpSLy7TtECJXxdo1mvZ3gH9yF5KgqzoHtx8cz6R54dQ"
 }
 
 #
@@ -263,7 +263,7 @@ Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiY
 
 GET http://127.0.0.1:8000/enrollment/enroll/1/
 Accept: application/json
-Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzk2MjY3NDg4LCJpYXQiOjE3OTYyNjcxODgsImp0aSI6ImJjOGU1ZWJjMWYzYzRmOGM4NjQ0NTQ0MWZiNjY1NGJjIiwidXNlcl9pZCI6IjcifQ.7kzc68Jr3ptnwoNr4wbbhTgHmfhttg5RayuE6123PoI
+Authorization: Bearer  eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzk2NDQ3MjUxLCJpYXQiOjE3OTY0NDY5NTIsImp0aSI6IjQxOTU2NGZmMjkzODQ1ZDRiMDgxNmZiMDE4YzAzZWNhIiwidXNlcl9pZCI6IjcifQ.0D89duyCku-cmAwo1beHDZB-a3zvJGSi-p1H-bkzDys
 
 #
 ###
@@ -285,4 +285,47 @@ Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiY
 
 {
     "id":3
+}
+
+#api call for list
+###
+
+POST http://127.0.0.1:8000/review/2/create
+Content-Type: application/json
+Authorization:Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzk2NDQ3NDUwLCJpYXQiOjE3OTY0NDcxNTAsImp0aSI6ImQ0MzYyODQzMmY3MzQxMWFhNTQ5ZGRkZWVlYTczOWZmIiwidXNlcl9pZCI6IjcifQ.q4Js506pENf6OfEWqYAOebS0HQTChAkkZvDSKCfnI1M
+
+
+{
+    "feedback": "Excellent course! The trainer explained every topic clearly.",
+    "rating": "5.0"
+}
+
+#
+###
+
+GET http://127.0.0.1:8000/review/retrieve/3
+Accept: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzk2NDQ3NDUwLCJpYXQiOjE3OTY0NDcxNTAsImp0aSI6ImQ0MzYyODQzMmY3MzQxMWFhNTQ5ZGRkZWVlYTczOWZmIiwidXNlcl9pZCI6IjcifQ.q4Js506pENf6OfEWqYAOebS0HQTChAkkZvDSKCfnI1M
+
+#
+###
+
+PUT http://127.0.0.1:8000/review/retrieve/3
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzk2NDQ3NjM1LCJpYXQiOjE3OTY0NDczMzUsImp0aSI6ImExZmJiZDQzMzgwNzQ2ZmFiM2UwYmJjOGIwODVlYjA2IiwidXNlcl9pZCI6IjcifQ.-0NtOUeTyiIK2ZejUOyIHlWlexgj3MboSDJme0unFEw
+
+{
+    "feedback": "very good course! The trainer explained every topic clearly.",
+    "rating": "4.0"
+}
+#
+###
+
+DELETE http://127.0.0.1:8000/review/retrieve/1
+Content-Type: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzk2NDQ3NjM1LCJpYXQiOjE3OTY0NDczMzUsImp0aSI6ImExZmJiZDQzMzgwNzQ2ZmFiM2UwYmJjOGIwODVlYjA2IiwidXNlcl9pZCI6IjcifQ.-0NtOUeTyiIK2ZejUOyIHlWlexgj3MboSDJme0unFEw
+
+
+{
+    "id":1
 }
