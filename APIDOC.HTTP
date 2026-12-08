@@ -263,14 +263,14 @@ Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiY
 
 GET http://127.0.0.1:8000/enrollment/enroll/1/
 Accept: application/json
-Authorization: Bearer  eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzk2NDQ3MjUxLCJpYXQiOjE3OTY0NDY5NTIsImp0aSI6IjQxOTU2NGZmMjkzODQ1ZDRiMDgxNmZiMDE4YzAzZWNhIiwidXNlcl9pZCI6IjcifQ.0D89duyCku-cmAwo1beHDZB-a3zvJGSi-p1H-bkzDys
+Authorization: Bearer  eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzk2NzQzMjAxLCJpYXQiOjE3OTY3NDI5MDEsImp0aSI6ImU3OThjN2Q5ZTg0YzQ3YzI4MmI0MjBiZjdhNzQyOWY3IiwidXNlcl9pZCI6IjcifQ.swqSwPB3FcqR-HRw_c2LaN92V3_AmvK8QPnqcVFOuvI
 
 #
 ###
 
 PUT http://127.0.0.1:8000/enrollment/enroll/3/
 Content-Type: application/json
-Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzk2MTAwNDU4LCJpYXQiOjE3OTYxMDAxNTgsImp0aSI6IjY3YWExZTRmYTg2MjQxMjViZGI5ZmE1NDY1YWRhZGUwIiwidXNlcl9pZCI6IjcifQ.cTyuPPQixRz_7ZlXsjq2M91DRDcebpp5E69lZn-HaVk
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzk2NzQzMjAxLCJpYXQiOjE3OTY3NDI5MDEsImp0aSI6ImU3OThjN2Q5ZTg0YzQ3YzI4MmI0MjBiZjdhNzQyOWY3IiwidXNlcl9pZCI6IjcifQ.swqSwPB3FcqR-HRw_c2LaN92V3_AmvK8QPnqcVFOuvI
 
 {
     "enrollment_date":"2026-08-21"
@@ -292,16 +292,16 @@ Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiY
 
 GET http://127.0.0.1:8000/review/list/
 Accept: application/json
-Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzk2NzM3NDE1LCJpYXQiOjE3OTY3MzcxMTUsImp0aSI6IjMyYzM1ZTAzM2M5YzQxZjA4MGQ1YmIxNmE0MGIzZWNiIiwidXNlcl9pZCI6IjcifQ.5rWqdtGJ7mZerkr0lZqZfel_2xY8N5R4Zf1nEbUhlBo
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzk2NzQzMjAxLCJpYXQiOjE3OTY3NDI5MDEsImp0aSI6ImU3OThjN2Q5ZTg0YzQ3YzI4MmI0MjBiZjdhNzQyOWY3IiwidXNlcl9pZCI6IjcifQ.swqSwPB3FcqR-HRw_c2LaN92V3_AmvK8QPnqcVFOuvI
 
 
 
 #api call for list
-### 
-POST http://127.0.0.1:8000/review/2/create
-Content-Type: application/json
-Authorization:Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzk2NDQ3NDUwLCJpYXQiOjE3OTY0NDcxNTAsImp0aSI6ImQ0MzYyODQzMmY3MzQxMWFhNTQ5ZGRkZWVlYTczOWZmIiwidXNlcl9pZCI6IjcifQ.q4Js506pENf6OfEWqYAOebS0HQTChAkkZvDSKCfnI1M
+###
 
+POST http://127.0.0.1:8000/review/4/enroll/
+Content-Type: application/json
+Authorization:Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzk2NzQzMjAxLCJpYXQiOjE3OTY3NDI5MDEsImp0aSI6ImU3OThjN2Q5ZTg0YzQ3YzI4MmI0MjBiZjdhNzQyOWY3IiwidXNlcl9pZCI6IjcifQ.swqSwPB3FcqR-HRw_c2LaN92V3_AmvK8QPnqcVFOuvI
 
 {
     "feedback": "Excellent course! The trainer explained every topic clearly.",
@@ -311,16 +311,16 @@ Authorization:Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYW
 #
 ###
 
-GET http://127.0.0.1:8000/review/retrieve/3
+GET http://127.0.0.1:8000/review/enroll/1/
 Accept: application/json
-Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzk2NDQ3NDUwLCJpYXQiOjE3OTY0NDcxNTAsImp0aSI6ImQ0MzYyODQzMmY3MzQxMWFhNTQ5ZGRkZWVlYTczOWZmIiwidXNlcl9pZCI6IjcifQ.q4Js506pENf6OfEWqYAOebS0HQTChAkkZvDSKCfnI1M
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzk2NzQzMjAxLCJpYXQiOjE3OTY3NDI5MDEsImp0aSI6ImU3OThjN2Q5ZTg0YzQ3YzI4MmI0MjBiZjdhNzQyOWY3IiwidXNlcl9pZCI6IjcifQ.swqSwPB3FcqR-HRw_c2LaN92V3_AmvK8QPnqcVFOuvI
 
 #
 ###
 
-PUT http://127.0.0.1:8000/review/retrieve/3
+PUT http://127.0.0.1:8000/review/enroll/1/
 Content-Type: application/json
-Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzk2NDQ3NjM1LCJpYXQiOjE3OTY0NDczMzUsImp0aSI6ImExZmJiZDQzMzgwNzQ2ZmFiM2UwYmJjOGIwODVlYjA2IiwidXNlcl9pZCI6IjcifQ.-0NtOUeTyiIK2ZejUOyIHlWlexgj3MboSDJme0unFEw
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzk2NzQzMjAxLCJpYXQiOjE3OTY3NDI5MDEsImp0aSI6ImU3OThjN2Q5ZTg0YzQ3YzI4MmI0MjBiZjdhNzQyOWY3IiwidXNlcl9pZCI6IjcifQ.swqSwPB3FcqR-HRw_c2LaN92V3_AmvK8QPnqcVFOuvI
 
 {
     "feedback": "Very good course! The trainer explained every topic clearly.",
@@ -329,9 +329,10 @@ Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiY
 #
 ###
 
-DELETE http://127.0.0.1:8000/review/retrieve/1
+DELETE http://127.0.0.1:8000/review/enroll/1/
+
 Content-Type: application/json
-Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzk2NDQ3NjM1LCJpYXQiOjE3OTY0NDczMzUsImp0aSI6ImExZmJiZDQzMzgwNzQ2ZmFiM2UwYmJjOGIwODVlYjA2IiwidXNlcl9pZCI6IjcifQ.-0NtOUeTyiIK2ZejUOyIHlWlexgj3MboSDJme0unFEw
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzk2NzQzMjAxLCJpYXQiOjE3OTY3NDI5MDEsImp0aSI6ImU3OThjN2Q5ZTg0YzQ3YzI4MmI0MjBiZjdhNzQyOWY3IiwidXNlcl9pZCI6IjcifQ.swqSwPB3FcqR-HRw_c2LaN92V3_AmvK8QPnqcVFOuvI
 
 
 {
