@@ -9,9 +9,24 @@ from Reviews.serializers import ReviewSerializer
 from course_manage.models import Course
 from rest_framework.generics import RetrieveUpdateDestroyAPIView
 # Create your views here.
-class ReviewListcreateView(APIView):
+
+class ReviewList(APIView):
+      authentication_classes = [JWTAuthentication]
+      permission_classes = [IsAuthenticated]
+
+      
+      def get(self,request):
+
+        instance = Review.objects.all()
+
+        serializer_instance = ReviewSerializer(instance,many=True)
+
+        return Response(data=serializer_instance.data)
+     
+class ReviewcreateView(APIView):
         authentication_classes = [JWTAuthentication]
         permission_classes = [IsAuthenticated]
+        
         def post(self,request,pk=None):
             course_id=pk
             form_data=request.data

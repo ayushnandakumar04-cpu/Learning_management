@@ -224,7 +224,7 @@ POST  http://127.0.0.1:8000/api/student/jwt/refresh/login
 Content-Type: application/json
 
 {
-    "refresh":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoicmVmcmVzaCIsImV4cCI6MTc5NjUzMzAyNiwiaWF0IjoxNzk2NDQ2NjI2LCJqdGkiOiIzYTQ5ZTRlODg3NDI0MGNhYWYyNThiNTU0NTFlMmVkMiIsInVzZXJfaWQiOiI3In0.NpSLy7TtECJXxdo1mvZ3gH9yF5KgqzoHtx8cz6R54dQ"
+    "refresh":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoicmVmcmVzaCIsImV4cCI6MTc5NjgyMzUxNSwiaWF0IjoxNzk2NzM3MTE1LCJqdGkiOiIyYWRhOGNkYWIyZTM0ODQ1YmVmNTM4NDdhMjAzNzRkMSIsInVzZXJfaWQiOiI3In0.9rVboTTAg0l5v3klSE10nDm0zX2ihtgSfnzYpbGWKcg"
 }
 
 #
@@ -287,9 +287,17 @@ Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiY
     "id":3
 }
 
-#api call for list
+#
 ###
 
+GET http://127.0.0.1:8000/review/list/
+Accept: application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzk2NzM3NDE1LCJpYXQiOjE3OTY3MzcxMTUsImp0aSI6IjMyYzM1ZTAzM2M5YzQxZjA4MGQ1YmIxNmE0MGIzZWNiIiwidXNlcl9pZCI6IjcifQ.5rWqdtGJ7mZerkr0lZqZfel_2xY8N5R4Zf1nEbUhlBo
+
+
+
+#api call for list
+### 
 POST http://127.0.0.1:8000/review/2/create
 Content-Type: application/json
 Authorization:Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzk2NDQ3NDUwLCJpYXQiOjE3OTY0NDcxNTAsImp0aSI6ImQ0MzYyODQzMmY3MzQxMWFhNTQ5ZGRkZWVlYTczOWZmIiwidXNlcl9pZCI6IjcifQ.q4Js506pENf6OfEWqYAOebS0HQTChAkkZvDSKCfnI1M
@@ -315,7 +323,7 @@ Content-Type: application/json
 Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzk2NDQ3NjM1LCJpYXQiOjE3OTY0NDczMzUsImp0aSI6ImExZmJiZDQzMzgwNzQ2ZmFiM2UwYmJjOGIwODVlYjA2IiwidXNlcl9pZCI6IjcifQ.-0NtOUeTyiIK2ZejUOyIHlWlexgj3MboSDJme0unFEw
 
 {
-    "feedback": "very good course! The trainer explained every topic clearly.",
+    "feedback": "Very good course! The trainer explained every topic clearly.",
     "rating": "4.0"
 }
 #

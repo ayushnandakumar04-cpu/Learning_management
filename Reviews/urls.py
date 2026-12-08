@@ -1,9 +1,9 @@
 from django.urls import path
-from Reviews.views import ReviewListcreateView,ReviewRetrieveUpdateDeleteView
+from Reviews.views import ReviewcreateView,ReviewRetrieveUpdateDeleteView,ReviewList
 
 urlpatterns=[
-
-    path('<int:pk>/create',ReviewListcreateView.as_view()),
+    path('list/',ReviewList.as_view()),
+    path('<int:pk>/create',ReviewcreateView.as_view()),
     path('retrieve/<int:pk>',ReviewRetrieveUpdateDeleteView.as_view())
 
 ]
