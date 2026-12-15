@@ -25,5 +25,6 @@ urlpatterns = [
     path('lesson/',include("lesson_manage.urls")),
     path('enrollment/',include("Enrolled_manage.urls")),
     path('review/',include("review.urls")),
+    path('task/',include("task_manage.urls"))
    
 ]

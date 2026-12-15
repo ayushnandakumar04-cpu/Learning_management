@@ -338,3 +338,47 @@ Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiY
 {
     "id":1
 }
+
+#============Task============#
+
+#api call for create
+###
+
+POST  http://127.0.0.1:8000/task/20/manage
+Content-Type: application/json
+Authorization: Token f93b750256d19b06232e211ad77ed98df947e7db
+
+{
+    "title":"write a program to list odd number",
+    "description":"program to list by using integer "
+}
+
+#
+###
+
+GET http://127.0.0.1:8000/task/manage/1
+Accept: application/json
+Authorization: Token f93b750256d19b06232e211ad77ed98df947e7db
+
+#
+###
+
+PUT  http://127.0.0.1:8000/task/manage/2
+Content-Type: application/json
+Authorization: Token f93b750256d19b06232e211ad77ed98df947e7db
+
+{
+    "title":"write a program to print largest number",
+    "description":""
+} 
+
+#
+###
+
+DELETE  http://127.0.0.1:8000/task/manage/3
+Content-Type:application/json
+Authorization: Token f93b750256d19b06232e211ad77ed98df947e7db
+
+{
+    "id":3
+}

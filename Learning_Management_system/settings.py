@@ -46,6 +46,11 @@ INSTALLED_APPS = [
     'lesson_manage',
     'Enrolled_manage',
     'review',
+    'task_manage',
+]
+
+DEFAULT_AUTHENTICATION_CLASSES=['rest_framework.authentication.TokenAuthentication',
+        'rest_framework_simplejwt.authentication.JWTAuthentication',
 ]
 
 MIDDLEWARE = [
